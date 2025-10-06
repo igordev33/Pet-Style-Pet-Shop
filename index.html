@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet&Style Pet Shop</title>
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header flex justify-between px-3 shadow">
+        <img class="header__logo" src="imagens/logo.png" alt="logo">
+        <nav class="header__nav flex text-lg items-center">
+            <a href="#" class="header__links p-1 hidden md:block">Home</a>
+            <a href="#" class="header__links p-1 hidden md:block">Serviços</a>
+            <a href="#" class="header__links p-1 hidden md:block">Depoimentos</a>
+            <button class="header__button text-white font-bold bg-blue-400 rounded-2xl w-32 mx-4">Contato</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="home flex flex-col justify-end items-center">
+            <h1 class="home__title title text-center text-5xl my-14 mx-4">Dedicação total ao seu Pet 24h</h1>
+            <button class="home__button text-white font-bold bg-blue-400 rounded-2xl w-32 my-14">Entre em contato</button>
+        </section>
+
+        <section class="servicos flex flex-col items-center">
+            <h2 class="servicos__title title text-4xl text-center">Serviços Prestados</h2>
+
+            <div class="servicos__card my-4 shadow-md">
+                <img src="imagens/shop-ico.png" alt="Icone de compras" class="mx-auto my-1.5">
+                <h3 class="text-center text-2xl font-bold my-1.5">Pet Shop Completo</h3>
+                <p class="mb-1.5 mx-2.5 text-base/7">Encontre tudo o que seu pet precisa em um só lugar: rações, brinquedos, acessórios e cuidados especiais, garantindo saúde e felicidade para o seu melhor amigo.</p>
+                <button class="text-white font-bold bg-blue-400 rounded-2xl w-5/6 h-10 mx-auto block my-2.5">Saiba Mais</button>
+            </div>
+
+            <div class="servicos__card my-4 shadow-md">
+                <img src="imagens/vet-ico.png" alt="Icone de hospital" class="mx-auto my-1.5">
+                <h3 class="text-center text-2xl font-bold my-1.5">Assistência Veterinária</h3>
+                <p class="mb-1.5 mx-2.5 text-base/7">Conte com uma equipe de veterinários experientes pronta para oferecer cuidados de qualidade, consultas e tratamentos personalizados para manter seu pet sempre saudável.</p>
+                <button class="text-white font-bold bg-blue-400 rounded-2xl w-5/6 h-10 mx-auto block my-2.5">Saiba Mais</button>
+            </div>
+
+            <div class="servicos__card my-4 shadow-md">
+                <img src="imagens/hotel-ico.png" alt="Icone de hotel" class="mx-auto my-1.5">
+                <h3 class="text-center text-2xl font-bold my-1.5">Hotel para o seu Pet</h3>
+                <p class="mb-1.5 mx-2.5 text-base/7">Deixe seu pet hospedado em um ambiente seguro e confortável, com atenção e carinho, enquanto você viaja ou precisa de um tempo para cuidar de outras atividades.</p>
+                <button class="text-white font-bold bg-blue-400 rounded-2xl w-5/6 h-10 mx-auto block my-2.5">Saiba Mais</button>
+            </div>
+        </section>
+
+        <section  class="depoimentos flex flex-col items-center">
+            <h2 class="title text-4xl text-center">Depoimentos de Nossos Clientes</h2>
+
+            <div class="depoimentos__card my-4 shadow-md w-11/12">
+                <img src="imagens/persona3.png" alt="Foto da Ana Beatriz" class="w-36 mx-auto">
+                <p class="text-center text-base/7"><strong>Nome:</strong> Ana Beatriz</p>
+                <p class="text-center text-base/7"><strong>Pet:</strong> Rex (Cachorro)</p>
+                <p class="text-center text-base/7"><strong>Depoimento:</strong> Recomendo 100%! Achei desde medicamentos até acessórios divertidos para o Rex. Serviço rápido e eficiente.</p>
+            </div>
+
+            <div class="depoimentos__card my-4 shadow-md w-11/12">
+                <img src="imagens/persona1.png" alt="Foto do Lucas Almeida" class="max-w-64 mx-auto">
+                <p class="text-center text-base/7"><strong>Nome:</strong> Lucas Almeida</p>
+                <p class="text-center text-base/7"><strong>Pet:</strong> Bella (Gato)</p>
+                <p class="text-center text-base/7"><strong>Depoimento:</strong> A Bella adorou a hospedagem! Fiquei tranquilo sabendo que ela estava bem cuidada e com atenção total da equipe.</p>
+            </div>
+
+            <div class="depoimentos__card my-4 shadow-md w-11/12">
+                <img src="imagens/persona2.png" alt="Foto do Felipe Martins" class="w-36 mx-auto">
+                <p class="text-center text-base/7"><strong>Nome:</strong> Felipe Martins</p>
+                <p class="text-center text-base/7"><strong>Pet:</strong> Mel (Cachorro)</p>
+                <p class="text-center text-base/7"><strong>Depoimento:</strong> Os veterinários são excelentes! A Mel recebeu atendimento personalizado e cuidadoso, fiquei muito tranquilo com o tratamento.</p>
+            </div>
+        </section>
+
+        <section class="contato">
+
+        </section>
+    </main>
+</body>
+</html>
