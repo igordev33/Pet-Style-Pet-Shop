@@ -9,73 +9,88 @@
 </head>
 <body>
     <header class="header flex justify-between px-3 shadow">
-        <img class="header__logo" src="imagens/logo.png" alt="logo">
+        <img class="header__logo h-11/12" src="imagens/logo.png" alt="logo">
         <nav class="header__nav flex text-lg items-center">
-            <a href="#" class="header__links p-1 hidden md:block">Home</a>
-            <a href="#" class="header__links p-1 hidden md:block">Serviços</a>
-            <a href="#" class="header__links p-1 hidden md:block">Depoimentos</a>
-            <button class="header__button text-white font-bold bg-blue-400 rounded-2xl w-32 mx-4">Contato</button>
+            <a href="#home" class="header__links p-2 m-2 hidden md:block">Home</a>
+            <a href="#servicos" class="header__links p-2 m-2 hidden md:block">Serviços</a>
+            <a href="#depoimentos" class="header__links p-2 m-2 hidden md:block">Depoimentos</a>
+            <button class="header__button text-white font-bold bg-blue-400 rounded-2xl w-32 mx-4 p-1 h-2/4 hover:bg-blue-500" onclick="window.open('https://wa.me/+5562983091240')">Contato</button>
         </nav>
     </header>
 
     <main>
-        <section class="home flex flex-col justify-end items-center">
-            <h1 class="home__title title text-center text-5xl my-14 mx-4">Dedicação total ao seu Pet 24h</h1>
-            <button class="home__button text-white font-bold bg-blue-400 rounded-2xl w-32 my-14">Entre em contato</button>
+        <section id="home" class="home flex flex-col justify-end items-center w-full  lg:items-start">
+            <h1 class="home__title title font-medium text-center text-5xl my-14 mx-4 lg:w-1/3 xl:ml-20">Dedicação total ao seu Pet 24h</h1>
+            <button class="home__button text-white font-medium bg-blue-400 rounded-2xl my-14 p-6 lg:ml-28 xl:ml-48" onclick="window.open('https://wa.me/+5562983091240')">Entre em contato</button>
         </section>
 
-        <section class="servicos flex flex-col items-center">
-            <h2 class="servicos__title title text-4xl text-center">Serviços Prestados</h2>
+        <section id="servicos" class="servicos w-full">
+            <h2 class="servicos__title title text-4xl text-center my-14 font-medium">Serviços Prestados</h2>
 
-            <div class="servicos__card my-4 shadow-md">
-                <img src="imagens/shop-ico.png" alt="Icone de compras" class="mx-auto my-1.5">
-                <h3 class="text-center text-2xl font-bold my-1.5">Pet Shop Completo</h3>
-                <p class="mb-1.5 mx-2.5 text-base/7">Encontre tudo o que seu pet precisa em um só lugar: rações, brinquedos, acessórios e cuidados especiais, garantindo saúde e felicidade para o seu melhor amigo.</p>
-                <button class="text-white font-bold bg-blue-400 rounded-2xl w-5/6 h-10 mx-auto block my-2.5">Saiba Mais</button>
-            </div>
+            <div class="flex flex-col items-center lg:flex-row w-full lg:justify-around">
+                <div class="servicos__card my-4 shadow-md w-11/12 lg:w-1/4">
+                    <img src="imagens/shop-ico.png" alt="Icone de compras" class="mx-auto my-1.5">
+                    <h3 class="text-center text-2xl font-bold my-1.5">Pet Shop Completo</h3>
+                    <p class="mb-1.5 mx-2.5 text-base/7">Encontre tudo o que seu pet precisa em um só lugar: rações, brinquedos, acessórios e cuidados especiais, garantindo saúde e felicidade para o seu melhor amigo.</p>
+                    <button class="text-white font-bold bg-blue-400 rounded-2xl w-5/6 h-10 mx-auto block my-2.5" onclick="window.open('https://wa.me/+5562983091240')">Saiba Mais</button>
+                </div>
 
-            <div class="servicos__card my-4 shadow-md">
-                <img src="imagens/vet-ico.png" alt="Icone de hospital" class="mx-auto my-1.5">
-                <h3 class="text-center text-2xl font-bold my-1.5">Assistência Veterinária</h3>
-                <p class="mb-1.5 mx-2.5 text-base/7">Conte com uma equipe de veterinários experientes pronta para oferecer cuidados de qualidade, consultas e tratamentos personalizados para manter seu pet sempre saudável.</p>
-                <button class="text-white font-bold bg-blue-400 rounded-2xl w-5/6 h-10 mx-auto block my-2.5">Saiba Mais</button>
-            </div>
+                <div class="servicos__card my-4 shadow-md w-11/12 lg:w-1/4">
+                    <img src="imagens/vet-ico.png" alt="Icone de hospital" class="mx-auto my-1.5">
+                    <h3 class="text-center text-2xl font-bold my-1.5">Assistência Veterinária</h3>
+                    <p class="mb-1.5 mx-2.5 text-base/7">Conte com uma equipe de veterinários experientes pronta para oferecer cuidados de qualidade, consultas e tratamentos personalizados para manter seu pet sempre saudável.</p>
+                    <button class="text-white font-bold bg-blue-400 rounded-2xl w-5/6 h-10 mx-auto block my-2.5" onclick="window.open('https://wa.me/+5562983091240')">Saiba Mais</button>
+                </div>
 
-            <div class="servicos__card my-4 shadow-md">
-                <img src="imagens/hotel-ico.png" alt="Icone de hotel" class="mx-auto my-1.5">
-                <h3 class="text-center text-2xl font-bold my-1.5">Hotel para o seu Pet</h3>
-                <p class="mb-1.5 mx-2.5 text-base/7">Deixe seu pet hospedado em um ambiente seguro e confortável, com atenção e carinho, enquanto você viaja ou precisa de um tempo para cuidar de outras atividades.</p>
-                <button class="text-white font-bold bg-blue-400 rounded-2xl w-5/6 h-10 mx-auto block my-2.5">Saiba Mais</button>
+                <div class="servicos__card my-4 shadow-md w-11/12 lg:w-1/4">
+                    <img src="imagens/hotel-ico.png" alt="Icone de hotel" class="mx-auto my-1.5">
+                    <h3 class="text-center text-2xl font-bold my-1.5">Hotel para o seu Pet</h3>
+                    <p class="mb-1.5 mx-2.5 text-base/7">Deixe seu pet hospedado em um ambiente seguro e confortável, com atenção e carinho, enquanto você viaja ou precisa de um tempo para cuidar de outras atividades.</p>
+                    <button class="text-white font-bold bg-blue-400 rounded-2xl w-5/6 h-10 mx-auto block my-2.5" onclick="window.open('https://wa.me/+5562983091240')">Saiba Mais</button>
+                </div>
             </div>
         </section>
 
-        <section  class="depoimentos flex flex-col items-center">
-            <h2 class="title text-4xl text-center">Depoimentos de Nossos Clientes</h2>
+        <section id="depoimentos" class="depoimentos">
+            <h2 class="title text-4xl text-center my-14 font-medium">Depoimentos de Nossos Clientes</h2>
 
-            <div class="depoimentos__card my-4 shadow-md w-11/12">
-                <img src="imagens/persona3.png" alt="Foto da Ana Beatriz" class="w-36 mx-auto">
-                <p class="text-center text-base/7"><strong>Nome:</strong> Ana Beatriz</p>
-                <p class="text-center text-base/7"><strong>Pet:</strong> Rex (Cachorro)</p>
-                <p class="text-center text-base/7"><strong>Depoimento:</strong> Recomendo 100%! Achei desde medicamentos até acessórios divertidos para o Rex. Serviço rápido e eficiente.</p>
-            </div>
-
-            <div class="depoimentos__card my-4 shadow-md w-11/12">
-                <img src="imagens/persona1.png" alt="Foto do Lucas Almeida" class="max-w-64 mx-auto">
-                <p class="text-center text-base/7"><strong>Nome:</strong> Lucas Almeida</p>
-                <p class="text-center text-base/7"><strong>Pet:</strong> Bella (Gato)</p>
-                <p class="text-center text-base/7"><strong>Depoimento:</strong> A Bella adorou a hospedagem! Fiquei tranquilo sabendo que ela estava bem cuidada e com atenção total da equipe.</p>
-            </div>
-
-            <div class="depoimentos__card my-4 shadow-md w-11/12">
-                <img src="imagens/persona2.png" alt="Foto do Felipe Martins" class="w-36 mx-auto">
-                <p class="text-center text-base/7"><strong>Nome:</strong> Felipe Martins</p>
-                <p class="text-center text-base/7"><strong>Pet:</strong> Mel (Cachorro)</p>
-                <p class="text-center text-base/7"><strong>Depoimento:</strong> Os veterinários são excelentes! A Mel recebeu atendimento personalizado e cuidadoso, fiquei muito tranquilo com o tratamento.</p>
+            <div class=" flex flex-col items-center lg:flex-row lg:justify-between">
+                <div class="depoimentos__card my-4 shadow-md w-11/12">
+                    <img src="imagens/persona3.png" alt="Foto da Ana Beatriz" class="w-36 mx-auto">
+                    <p class="text-center text-base/7"><strong>Nome:</strong> Ana Beatriz</p>
+                    <p class="text-center text-base/7"><strong>Pet:</strong> Rex (Cachorro)</p>
+                    <p class="text-center text-base/7"><strong>Depoimento:</strong> Recomendo 100%! Achei desde medicamentos até acessórios divertidos para o Rex. Serviço rápido e eficiente.</p>
+                </div>
+                <div class="depoimentos__card my-4 shadow-md w-11/12">
+                    <img src="imagens/persona1.png" alt="Foto do Lucas Almeida" class="max-w-64 mx-auto">
+                    <p class="text-center text-base/7"><strong>Nome:</strong> Lucas Almeida</p>
+                    <p class="text-center text-base/7"><strong>Pet:</strong> Bella (Gato)</p>
+                    <p class="text-center text-base/7"><strong>Depoimento:</strong> A Bella adorou a hospedagem! Fiquei tranquilo sabendo que ela estava bem cuidada e com atenção total da equipe.</p>
+                </div>
+                <div class="depoimentos__card my-4 shadow-md w-11/12">
+                    <img src="imagens/persona2.png" alt="Foto do Felipe Martins" class="w-36 mx-auto">
+                    <p class="text-center text-base/7"><strong>Nome:</strong> Felipe Martins</p>
+                    <p class="text-center text-base/7"><strong>Pet:</strong> Mel (Cachorro)</p>
+                    <p class="text-center text-base/7"><strong>Depoimento:</strong> Os veterinários são excelentes! A Mel recebeu atendimento personalizado e cuidadoso, fiquei muito tranquilo com o tratamento.</p>
+                </div>
             </div>
         </section>
 
         <section class="contato">
+            <h2 class="title text-4xl text-center mt-14 font-medium">Onde Estamos?</h2>
+            <p class="text-center mb-14">Venha nos fazer uma visita com seu bichinho de estimação.</p>
+            <div class="w-lvw lg:w-3/4 m-auto mb-9">
+                <iframe class="w-11/12 m-auto mb-9" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1910.7528909029609!2d-49.3666079614757!3d-16.7015968769574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935e58aa604bbe3f%3A0x125c518c1247b92b!2sCondominio%20Jardim%20das%20Oliveiras%2C%20Goi%C3%A2nia%20-%20GO!5e0!3m2!1spt-BR!2sbr!4v1759853026023!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <p class="text-center"><strong>Estr. B - Condomínio Jardim Das Oliveiras - Goiânia - GO</strong></p>
+                <p class="text-center mb-3">FONE: (62) 98309-1240</p>
+                <p class="text-center"><strong>Horário de funcionamento</strong></p>
+                <p class="text-center">seg à sexta 08 às 18hrs</p>
+                <p class="text-center">sabado 08 às 13hrs</p>
+            </div>
 
+            <footer class="mt-16 bg-blue-950 p-5">
+                <p class="text-white text-center">Site desenvolvido por <a href="#" class="font-medium hover:underline">Igor Augusto Ferreira Sampaio</a></p>
+            </footer>
         </section>
     </main>
 </body>

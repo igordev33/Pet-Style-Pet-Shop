@@ -1,3 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+
 .title {
     font-variant: small-caps;
 }
@@ -8,19 +12,6 @@ main {
 
 .header {
     height: 12vh;
-    width: 100%;
-}
-
-.header__logo {
-    height: 95%;
-}
-
-.header__nav {
-    height: 100%;
-}
-
-.header__button {
-    height: 50%;
 }
 
 .home {
@@ -28,17 +19,11 @@ main {
     height: 88vh;
     background-size: cover;
     background-repeat: no-repeat;
+    background-position: center center;
 }
 
-.home__button {
-    width: 80%;
-    height: 7%;
-}
-
-.servicos {
-    width: 100%;
-}
-
-.servicos__card {
-    width: 90%;
+@media (min-width: 1024px) {
+    .home {
+        background-image: url(../imagens/home-bg-lg.jpg);
+    }
 }
